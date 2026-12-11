@@ -12,3 +12,4 @@ Each directory contains a description, build instructions, and any known workaro
 | [003](003/) | [Copy-in of discontiguous sections to `CONTIGUOUS` dummy arguments](003/README.md) | NVHPC |
 | [004](004/) | [C++ exceptions from direct `extern "C"` calls](004/README.md) | NVHPC |
 | [005](005/) | [Default initialization of Fortran OpenMP `PRIVATE` arrays](005/README.md) | NVHPC, GNU Fortran, Intel classic and LLVM, classic Flang |
+| [006](006/) | [Allocation status of OpenMP `PRIVATE` allocatable scalars](006/README.md) | Intel LLVM (ifx) |
